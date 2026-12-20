@@ -54,6 +54,7 @@ You can refer to the description of each yml below to find the Workflow you need
 | `dify_course_demo.yml` | Automatically generate a full course. ![](./snapshots/GZvTSh3aYAEMAQ5.jpeg) | [dify_course](https://github.com/pekingmuge/dify_course) |
 | `simple-kimi.yml` | Simple self-made Kimi ![](./snapshots/Xnip2024-10-31_17-33-34.jpg) | [aws-samples](https://github.com/aws-samples/dify-aws-tool/tree/main/workflow) |
 | `Claude3 Code Translation.yml` | Code translation workflow between different programming languages ![](./snapshots/Xnip2024-10-31_17-38-34.jpg) | [aws-samples](https://github.com/aws-samples/dify-aws-tool/tree/main/workflow) |
+| [ReMynd](https://remyndai.com) | Local photographic memory for your Mac and your AI agents. | - |
 
 ## Chatbots
 
